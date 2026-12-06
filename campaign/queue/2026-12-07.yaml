@@ -3,7 +3,7 @@ note: 'The week-of-2026-10-26 posts, rescheduled: none have gone out yet (page s
 posts:
 - id: 2026-11-23-divyrs-ig-1
   account: divyrs-instagram
-  publish_at: 2026-11-23 19:30
+  publish_at: 2026-12-07 19:30
   status: approved
   text: |
     In a room of just 23 people, there's a better than 50% chance two of them share a birthday.
@@ -18,7 +18,7 @@ posts:
   image: campaign/images/2026-10-26/divyrs-birthday.png
 - id: 2026-11-23-divyrs-ig-2
   account: divyrs-instagram
-  publish_at: 2026-11-25 19:30
+  publish_at: 2026-12-09 19:30
   status: approved
   text: |
     Binary search finds one item in a sorted list of 1,000,000 in at most 20 steps.
@@ -34,7 +34,7 @@ posts:
   image: campaign/images/2026-10-26/divyrs-binary-search.png
 - id: 2026-11-23-divyrs-ig-3
   account: divyrs-instagram
-  publish_at: 2026-11-27 19:30
+  publish_at: 2026-12-11 19:30
   status: approved
   text: |
     Running a business without a proper website? We build them.
@@ -53,7 +53,7 @@ posts:
   image: campaign/images/2026-10-26/divyrs-studio.png
 - id: 2026-11-23-divyrs-ig-4
   account: divyrs-instagram
-  publish_at: 2026-11-29 12:30
+  publish_at: 2026-12-13 12:30
   status: approved
   text: |
     Three doors. A car behind one. You pick a door, the host opens another to show a goat, and asks: switch?
@@ -70,7 +70,7 @@ posts:
   image: campaign/images/2026-10-26/divyrs-monty-hall.png
 - id: 2026-11-23-divyrs-fb-1
   account: divyrs-facebook
-  publish_at: 2026-11-23 20:00
+  publish_at: 2026-12-07 20:00
   status: approved
   text: |
     Put 23 people in a room. The chance that two share a birthday is better than 50%.
@@ -81,7 +81,7 @@ posts:
   image: campaign/images/2026-10-26/divyrs-birthday.png
 - id: 2026-11-23-divyrs-fb-2
   account: divyrs-facebook
-  publish_at: 2026-11-26 20:00
+  publish_at: 2026-12-10 20:00
   status: approved
   text: |
     Need a website or a simple AI tool for your business?
@@ -93,7 +93,7 @@ posts:
   image: campaign/images/2026-10-26/divyrs-studio.png
 - id: 2026-11-23-divyrs-fb-3
   account: divyrs-facebook
-  publish_at: 2026-11-28 13:00
+  publish_at: 2026-12-12 13:00
   status: approved
   text: |
     How does binary search find one name among a million in just 20 steps? It throws away half the list every time.
@@ -103,7 +103,7 @@ posts:
   image: campaign/images/2026-10-26/divyrs-binary-search.png
 - id: 2026-11-23-divyrs-li-1
   account: divyrs-linkedin
-  publish_at: 2026-11-24 08:30
+  publish_at: 2026-12-08 08:30
   status: approved
   text: |
     What we've shipped at Divyrs this year:
@@ -122,7 +122,7 @@ posts:
     #BuildInPublic #IndieMaker #MadeInIndia
 - id: 2026-11-23-divyrs-li-2
   account: divyrs-linkedin
-  publish_at: 2026-11-26 12:30
+  publish_at: 2026-12-10 12:30
   status: approved
   text: |
     Why we teach algorithms with animation instead of slides:
@@ -136,7 +136,7 @@ posts:
     #DSA #Algorithms #EdTech #LearnToCode
 - id: 2026-11-23-divyrs-li-3
   account: divyrs-linkedin
-  publish_at: 2026-11-27 17:30
+  publish_at: 2026-12-11 17:30
   status: approved
   text: |
     Small businesses ask us the same question every week: "Do I need an app, or just a website?"
@@ -150,7 +150,7 @@ posts:
     #SmallBusiness #WebDevelopment #AITools
 - id: 2026-11-23-llt-ig-1
   account: livelifetricks-instagram
-  publish_at: 2026-11-23 21:00
+  publish_at: 2026-12-07 21:00
   status: approved
   text: |
     New tax regime or old? There is no single right answer. It depends on how much you claim in deductions.
@@ -165,7 +165,7 @@ posts:
   image: campaign/images/2026-10-26/llt-regime.png
 - id: 2026-11-23-llt-ig-2
   account: livelifetricks-instagram
-  publish_at: 2026-11-25 21:00
+  publish_at: 2026-12-09 21:00
   status: approved
   text: |
     Paying one extra EMI a year on a home loan can take years off a 20-year loan.
@@ -180,7 +180,7 @@ posts:
   image: campaign/images/2026-10-26/llt-emi.png
 - id: 2026-11-23-llt-ig-3
   account: livelifetricks-instagram
-  publish_at: 2026-11-27 21:00
+  publish_at: 2026-12-11 21:00
   status: approved
   text: |
     Making a marriage biodata? Do it in 5 minutes.
@@ -197,7 +197,7 @@ posts:
   image: campaign/images/2026-10-26/llt-biodata.png
 - id: 2026-11-23-llt-ig-4
   account: livelifetricks-instagram
-  publish_at: 2026-11-29 19:30
+  publish_at: 2026-12-13 19:30
   status: approved
   text: |
     Your CTC is not your salary.
@@ -212,7 +212,7 @@ posts:
   image: campaign/images/2026-10-26/llt-ctc.png
 - id: 2026-11-23-llt-fb-1
   account: livelifetricks-facebook
-  publish_at: 2026-11-24 20:00
+  publish_at: 2026-12-08 20:00
   status: approved
   text: |
     New tax regime or old: which saves you more this year?
@@ -222,7 +222,7 @@ posts:
   image: campaign/images/2026-10-26/llt-regime.png
 - id: 2026-11-23-llt-fb-2
   account: livelifetricks-facebook
-  publish_at: 2026-11-26 20:00
+  publish_at: 2026-12-10 20:00
   status: approved
   text: |
     Wedding in the family? Make the marriage biodata in 5 minutes: 45 designs, 15 free, icons for every faith, ready to share on WhatsApp.
@@ -230,7 +230,7 @@ posts:
   image: campaign/images/2026-10-26/llt-biodata.png
 - id: 2026-11-23-llt-fb-3
   account: livelifetricks-facebook
-  publish_at: 2026-11-28 20:00
+  publish_at: 2026-12-12 20:00
   status: approved
   text: |
     One extra EMI a year can take years off a 20-year home loan. See how much it saves on your loan:
@@ -238,8 +238,8 @@ posts:
   image: campaign/images/2026-10-26/llt-emi.png
 - id: 2026-11-23-ais-li-1
   account: aiinterviewstack-linkedin
-  publish_at: 2026-11-23 12:30
-  status: approved
+  publish_at: 2026-12-07 12:30
+  status: posted
   text: |
     Interview question we're seeing more often:
 
@@ -254,9 +254,12 @@ posts:
     https://aiinterviewstack.com
 
     #InterviewPrep #ClaudeCode #AIEngineering #SoftwareEngineering
+  posted_at: 2026-12-04 00:40
+  platform_post_id: urn:li:share:7534714661238321152
+  posted_via: windsor.ai (by hand from Claude)
 - id: 2026-11-23-ais-li-2
   account: aiinterviewstack-linkedin
-  publish_at: 2026-11-25 08:30
+  publish_at: 2026-12-09 08:30
   status: approved
   text: |
     "When would you delegate work to a subagent instead of doing it in the main session?"
@@ -273,7 +276,7 @@ posts:
     #InterviewPrep #AIAgents #GenAI #Careers
 - id: 2026-11-23-ais-li-3
   account: aiinterviewstack-linkedin
-  publish_at: 2026-11-27 12:30
+  publish_at: 2026-12-11 12:30
   status: approved
   text: |
     System-design question for AI-era interviews:
@@ -292,7 +295,7 @@ posts:
     #SystemDesign #DevOps #AIEngineering #InterviewPrep
 - id: 2026-11-23-pdf-li-1
   account: mypdfupdate-linkedin
-  publish_at: 2026-11-24 12:30
+  publish_at: 2026-12-08 12:30
   status: approved
   text: |
     Most free PDF websites upload your file to their server. For salary slips, contracts or ID documents, that's a risk.
@@ -304,7 +307,7 @@ posts:
     #Privacy #PDF #DataProtection #Productivity
 - id: 2026-11-23-pdf-li-2
   account: mypdfupdate-linkedin
-  publish_at: 2026-11-26 08:30
+  publish_at: 2026-12-10 08:30
   status: approved
   text: |
     Got a scanned PDF you can't search or copy text from?
@@ -317,7 +320,7 @@ posts:
     #OfficeTips #PDF #Productivity #OCR
 - id: 2026-11-23-pdf-li-3
   account: mypdfupdate-linkedin
-  publish_at: 2026-11-27 08:30
+  publish_at: 2026-12-11 08:30
   status: approved
   text: |
     A 2-minute workflow for HR teams sending offer letters:
@@ -332,7 +335,7 @@ posts:
     #HR #Recruiting #PDF #OfficeTips
 - id: 2026-11-23-cog-li-1
   account: cognibrainpro-linkedin
-  publish_at: 2026-11-23 17:30
+  publish_at: 2026-12-07 17:30
   status: approved
   text: |
     Quick puzzle. Answer in 10 seconds:
@@ -348,7 +351,7 @@ posts:
     #CriticalThinking #Puzzles #Aptitude #BrainTraining
 - id: 2026-11-23-cog-li-2
   account: cognibrainpro-linkedin
-  publish_at: 2026-11-25 17:30
+  publish_at: 2026-12-09 17:30
   status: approved
   text: |
     Mental math trick: multiplying a two-digit number by 11.
@@ -365,7 +368,7 @@ posts:
     #MentalMath #Aptitude #Learning #BrainTraining
 - id: 2026-11-23-cog-li-3
   account: cognibrainpro-linkedin
-  publish_at: 2026-11-27 12:30
+  publish_at: 2026-12-11 12:30
   status: approved
   text: |
     15 minutes a day. Mental math, memory, focus, logic, observation and critical thinking.
